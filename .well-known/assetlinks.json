@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.frontporchrecovery.app",
+      "sha256_cert_fingerprints": [
+        "F3:E2:AF:F6:C4:A1:4A:91:2A:61:A1:94:0D:40:EB:AC:2B:49:3B:2F:7A:8D:A4:7B:D9:0A:39:B5:F3:FE:7A:74",
+        "C2:93:D3:87:9B:01:33:F0:F5:7B:EA:8C:31:AD:2F:E0:5F:BF:32:C9:BE:7C:7A:06:F2:87:8D:57:AE:D4:67:76",
+        "80:E8:8E:12:F0:4C:97:AB:59:BA:58:5B:57:58:35:1A:A7:47:13:96:CB:80:56:5F:26:13:E1:35:14:51:D8:B9"
+      ]
+    }
+  }
+]
